@@ -1,21 +1,21 @@
-# # Question no. 1:
-# L = []
-# A = input("Enter the name of the First Fruit: ")
-# B = input("Enter the name of the Second Fruit: ")
-# C = input("Enter the name of the Third Fruit: ")
-# D = input("Enter the name of the Fourth Fruit: ")
-# E = input("Enter the name of the Fifth Fruit: ")
-# F = input("Enter the name of the Sixth Fruit: ")
-# G = input("Enter the name of the Seventh Fruit: ")
-# L.append(A)
-# L.append(B)
-# L.append(C)
-# L.append(D)
-# L.append(E)
-# L.append(F)
-# L.append(G)
+# Question no. 1:
+L = []
+A = input("Enter the name of the First Fruit: ")
+B = input("Enter the name of the Second Fruit: ")
+C = input("Enter the name of the Third Fruit: ")
+D = input("Enter the name of the Fourth Fruit: ")
+E = input("Enter the name of the Fifth Fruit: ")
+F = input("Enter the name of the Sixth Fruit: ")
+G = input("Enter the name of the Seventh Fruit: ")
+L.append(A)
+L.append(B)
+L.append(C)
+L.append(D)
+L.append(E)
+L.append(F)
+L.append(G)
 
-# print(f''' The List of Fruits is as follows: {L[0]}, {L[1]}, {L[2]}, {L[3]}, {L[4]}, {L[5]} and {L[6]}''')
+print(f''' The List of Fruits is as follows: {L[0]}, {L[1]}, {L[2]}, {L[3]}, {L[4]}, {L[5]} and {L[6]}''')
 
 # Question no. 2:
 M = []
